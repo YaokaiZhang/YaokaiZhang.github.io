@@ -13,8 +13,8 @@ export const profile = {
   photo: 'media/about/portrait.jpg',
 
   about: [
-    'I’ve worked in research and industry, across ML/AI, data, and signal processing, because I love learning by doing.',
-    'As building gets easier, I care most about the parts that don’t: defining the problem, deciding what to build, judging the result, and understanding the whole picture. That is, critical thinking and taste.',
+    'I’ve worked in research and industry, across ML/AI, data, and signal processing.',
+    'I work mostly on data and ML. I also build the software around it, and keep an eye on what it costs to run.',
   ],
 
   // Folded "Outside work" section under the about text. Set facts to null to hide it.
