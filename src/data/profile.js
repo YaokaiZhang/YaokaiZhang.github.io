@@ -14,7 +14,7 @@ export const profile = {
 
   about: [
     'I’ve worked in research and industry, across ML/AI, data, and signal processing. My research and publications in ML during my bachelor’s got me my first job in data and LLMs, where I learned firsthand how much data matters, sometimes more than the algorithm. So now I’m here, doing a master’s in data.',
-    'I work mostly on data and ML. I also build the software around it, and keep an eye on what it costs to run. I approach new problems with the same passion for learning that got me into engineering in the first place.',
+    'I work mostly on data and AI. I also build the software around it, and keep an eye on what it costs to run. I approach new problems with the same passion for learning that got me into engineering in the first place.',
   ],
 
   // Folded "Outside work" section under the about text. Set facts to null to hide it.
