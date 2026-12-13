@@ -53,7 +53,18 @@ export function observeReveals(root) {
     { rootMargin: '0px 0px -12% 0px', threshold: 0.05 },
   );
   items.forEach((n) => io.observe(n));
-  return () => io.disconnect();
+  // The bottom margin hides items near the fold until they scroll up. On a page that
+  // can't scroll (or after a resize) nothing would ever reveal them, so show whatever
+  // is already on screen.
+  const showOnScreen = () => items.forEach((n) => {
+    if (!n.classList.contains('is-in') && n.getBoundingClientRect().top < window.innerHeight) {
+      n.classList.add('is-in');
+      io.unobserve(n);
+    }
+  });
+  const settle = requestAnimationFrame(() => requestAnimationFrame(showOnScreen));
+  window.addEventListener('resize', showOnScreen);
+  return () => { cancelAnimationFrame(settle); window.removeEventListener('resize', showOnScreen); io.disconnect(); };
 }
 
 /** Play videos only while visible; saves battery and keeps GIF-like loops smooth. */
